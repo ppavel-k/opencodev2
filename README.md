@@ -1,3 +1,5 @@
+Without authentication
+
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
